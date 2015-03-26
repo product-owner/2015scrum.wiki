@@ -16,6 +16,6 @@ Welcome to the 2015scrum wiki!
 
 小型內容管理系統: http://cmsimply.cycu.org/ http://www.cmsimply.com
 
-PDM/ERP/CRM/PLM: https://github.com/tinyerp/odoo-docker
+PDM/ERP/CRM/PLM: https://www.odoo.com/
 
 MCAD: Creo, http://www.freecadweb.org and http://solvespace.com
